@@ -6,4 +6,4 @@ One of Esyx's most convenient features is the ability to log in to e926 and sync
 4. From there, copy your key (or generate a new one).
 5. In Esyx, head to Settings > Log In, and enter your username and API key there.
 
-That's it!
+That's it! Your preferences will now automatically be synced between the web and Esyx.
