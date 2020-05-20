@@ -2,8 +2,5 @@
 
 - [[How do I log in?|Logging Into e926]]
 - [[How do I allow mature content to be displayed?|Allowing Mature Content]]
-
-## Features
-
-- [[Saved Tags]]
-- [[Recent Searches]]
+- [[How can I save tags for later?|Saved Tags]]
+- [[How can I see my search history?|Recent Searches]]
